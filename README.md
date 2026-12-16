@@ -50,7 +50,7 @@ A ideia é construir uma ferramenta que vá além da simples consulta de endere�
 | Axios | Comunicação com APIs externas |
 | HTML5 | Estruturação das páginas |
 | CSS3 | Estilização da interface |
-| PostgreSQL | Tecnologia estudada durante a trajetória de desenvolvimento |
+
 
 **Observação:** o PostgreSQL faz parte dos meus estudos e da evolução técnica, mas não deve ser entendido como banco de dados já integrado à versão atual da aplicação.
 
@@ -94,23 +94,32 @@ A aplicação foi organizada em módulos, separando as responsabilidades de rota
 Projeto---Memoria-do-Local/
 │
 ├── public/
-│   └── Arquivos públicos da aplicação
+│   ├── css/
+│   ├── images/
+│   └── js/
 │
 ├── services/
-│   └── Serviços responsáveis pelas consultas às APIs
+│   ├── consultarCaseCepService.js
+│   ├── consultarCaseTextoService.js
+│   ├── ibgeService.js
+│   ├── nominatimService.js
+│   ├── viaCepService.js
+│   └── wikipediaService.js
 │
 ├── utils/
-│   └── Funções auxiliares e organização dos dados
+│   ├── criarConsultaGeografica.js
+│   ├── identificarPesquisa.js
+│   └── montarLocalHistorico.js
 │
 ├── views/
-│   └── Templates EJS
+│   ├── components/
+│   ├── partials/
+│   └── index.ejs
 │
+├── .gitignore
 ├── index.js
-│   └── Inicialização do servidor e configuração das rotas
-│
 ├── package.json
 ├── package-lock.json
-├── .gitignore
 └── README.md
 ```
 
